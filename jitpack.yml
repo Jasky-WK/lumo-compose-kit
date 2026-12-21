@@ -1,5 +1,6 @@
 jdk:
   - openjdk17
 before_install:
+  - export PATH="$PATH:$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/cmdline-tools/tools/bin"
   - yes | sdkmanager --licenses > /dev/null 2>&1 || true
-  - sdkmanager "platforms;android-37" "build-tools;35.0.0" > /dev/null 2>&1 || true
+  - sdkmanager --install "platforms;android-37" || true
