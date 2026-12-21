@@ -1,0 +1,4 @@
+jdk:
+  - openjdk17
+before_install:
+  - yes | sdkmanager --licenses > /dev/null 2>&1 || true
